@@ -11,7 +11,7 @@ class PatientData(BaseModel):
     scr: float = Field(..., description="血清肌酐 (μmol/L)", ge=1, le=500)
     tb: float = Field(..., description="总胆红素 (μmol/L)", ge=1, le=1000)
     auc_range: Tuple[float, float] = Field(
-        default=(160, 291.7), 
+        default=(160, 240), 
         description="目标AUC24h范围 (mg·h/L)"
     )
     
